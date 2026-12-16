@@ -1,0 +1,14 @@
+{
+  "scope": "native predicate only; all inputs valid ABI-domain fixtures",
+  "source_sha256": "012a377ee953c40f7352dc8f682f1eccb27118801e0db6cffe53021306a0c1fa",
+  "binary_sha256": "4461a58ddf6f87a112dd47d2246f3eaf9b36170401eb19ea07d02ca041d1852d",
+  "checker_sha256": "15647e361a4e36b308545ca1d91ef93e693e53585587e72fae707f5cf65ff3fa",
+  "python": "3.12.16",
+  "python_optimize": 0,
+  "compiler": "gcc (Debian 14.2.0-19) 14.2.0",
+  "machine": "x86_64",
+  "cases": 589824,
+  "passed": 589824,
+  "failed": 0,
+  "first_failures": []
+}
